@@ -36,8 +36,9 @@ const darkTheme: Theme = {
   font: "Inter, -apple-system, BlinkMacSystemFont, Avenir, Lato",
   monoFont: "Roboto Mono, monospace",
   canvasFont: "Arial",
-  themeColor: "hsl(230, 70%, 55%)",
-  onSurfaceColor: "#ffffff",
+  // my-ai-music studio accent (green), replacing signal's default blue.
+  themeColor: "#19dd5f",
+  onSurfaceColor: "#07110c",
   textColor: "#ffffff",
   secondaryTextColor: "hsl(223, 12%, 60%)",
   tertiaryTextColor: "#5a6173",

@@ -23,6 +23,7 @@ import { GlobalCSS } from "../Theme/GlobalCSS"
 import { Toast } from "../ui/Toast"
 import { ElectronCallbackHandler } from "./ElectronCallbackHandler"
 import { LocalizationProvider } from "./LocalizationProvider"
+import { WebMessageBridge } from "./WebMessageBridge"
 
 const rootStore = new RootStore()
 
@@ -46,6 +47,7 @@ export function App() {
                                 {isRunningInElectron() && (
                                   <ElectronCallbackHandler />
                                 )}
+                                <WebMessageBridge />
                                 <RootView />
                               </TempoEditorProvider>
                             </ArrangeViewProvider>

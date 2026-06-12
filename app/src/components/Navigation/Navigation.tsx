@@ -205,23 +205,8 @@ export const Navigation: FC = () => {
               <Localized name="help" />
             </TabTitle>
           </Tab>
-
-          <Tab>
-            <Forum style={IconStyle} />
-            <TabTitle>
-              <a
-                href="https://discord.gg/XQxzNdDJse"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Discord
-              </a>
-            </TabTitle>
-          </Tab>
         </>
       )}
-
-      <UserButton />
     </Container>
   )
 }
